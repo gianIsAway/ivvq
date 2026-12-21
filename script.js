@@ -41,3 +41,32 @@ if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: re
         observer.observe(el);
     });
 }
+
+// Abas de serviços: navegação por rato e teclado.
+const serviceTabs = Array.from(document.querySelectorAll('.service-tabs [role="tab"]'));
+function activateServiceTab(tab, focus = false) {
+    serviceTabs.forEach(button => {
+        const active = button === tab;
+        button.setAttribute('aria-selected', String(active));
+        button.tabIndex = active ? 0 : -1;
+        document.getElementById(button.getAttribute('aria-controls')).hidden = !active;
+    });
+    if (focus) tab.focus();
+}
+serviceTabs.forEach((tab, index) => {
+    tab.addEventListener('click', () => activateServiceTab(tab));
+    tab.addEventListener('keydown', event => {
+        const next = { ArrowRight: (index + 1) % serviceTabs.length,
+            ArrowLeft: (index + serviceTabs.length - 1) % serviceTabs.length,
+            Home: 0, End: serviceTabs.length - 1 }[event.key];
+        if (next === undefined) return;
+        event.preventDefault();
+        activateServiceTab(serviceTabs[next], true);
+    });
+});
+function openLinkedService() {
+    const tab = serviceTabs.find(button => '#' + button.getAttribute('aria-controls') === location.hash);
+    if (tab) activateServiceTab(tab);
+}
+window.addEventListener('hashchange', openLinkedService);
+openLinkedService();

@@ -10,3 +10,5 @@ Atualização IVV: logótipo no cabeçalho e rodapé, favicon nas duas páginas.
 CATERING: imagens SVG locais são ilustrações provisórias, não fotografias reais. Substituir por fotografias autorizadas e confirmar serviços antes de publicar. Testemunhos omitidos até existirem reais. Formulário de catering por e-mail, sem servidor próprio.
 
 EMAIL: publicar ou abrir via Live Server, preencher um pedido fictício e enviar. Abrir nexora.consultorias@gmail.com e confirmar a ativação no email do FormSubmit (ver spam). Enviar novo pedido de teste e confirmar receção. O serviço externo apresenta a sua página de confirmação e pode exigir CAPTCHA. Não foi testado o envio real. WhatsApp continua disponível como contacto alternativo. Antes de publicar, informar os clientes sobre o tratamento dos dados pelo serviço externo e confirmar os requisitos de privacidade.
+
+Revisão: serviços reunidos em três abas; galeria ilustrativa removida. Formulário FormSubmit preservado.
