@@ -1,0 +1,6 @@
+IVV — Website estático
+Abra index.html no navegador. Para publicar, envie index.html, catering.html, style.css, script.js e assets para um repositório GitHub e ative Pages em Settings > Pages, branch main, /root.
+As fotografias não foram fornecidas. O site funciona com fundos e títulos provisórios; adicione fotografias autorizadas em assets com os nomes hero.webp (montagem executiva e chef, horizontal), ines.webp, nexora.webp, restaurante.webp, catering.webp, casamentos.webp, empresas.webp, privados.webp, gastronomia.webp. O logótipo IVV é tipográfico provisório. As fontes Google precisam de internet; existem alternativas locais.
+O formulário abre WhatsApp com mensagem preenchida, não envia automaticamente nem guarda dados. O número foi interpretado como português (+351). Confirme o número, nome, textos e serviços antes de publicar. O link do restaurante está marcado como em breve. Não há servidor nem alojamento configurado.
+
+ATUALIZAÇÃO: ines.webp é a fotografia fornecida; hero.webp é uma composição provisória com essa fotografia; nexora.webp é um recorte da captura fornecida; catering.webp reutiliza a fotografia de eventos. As demais fotografias ainda não foram fornecidas e permanecem com fundos provisórios.
