@@ -606,35 +606,125 @@ footer {
 }
 
 /* Revisão editorial da página de catering */
-.catering-page .catering-hero { min-height: 570px; }
-.catering-page .catering-hero h1 { max-width: 850px; }
-.catering-page .strip { margin-top: 32px; }
-.catering-page section { padding: 72px 0; }
-.catering-page .intro { margin-bottom: 30px; }
-.editorial-grid { display: grid; grid-template-columns: 0.9fr 1.1fr; gap: clamp(30px, 6vw, 100px); align-items: start; }
-.editorial-copy { max-width: 720px; }
-.editorial-copy p:first-child { margin-top: 0; }
-.editorial-copy p { margin-bottom: 20px; }
-.service-tabs { display: grid; grid-template-columns: repeat(3, 1fr); border-bottom: 1px solid #d4af3740; }
-.service-tabs button { background: transparent; color: var(--muted); border: 0; border-bottom: 3px solid transparent; padding: 18px 8px; cursor: pointer; font-weight: 600; }
-.service-tabs button[aria-selected="true"] { color: var(--light); border-bottom-color: var(--gold); background: #d4af370b; }
-.service-panel { padding: 32px 0 12px; }
-.service-panel[hidden] { display: none; }
-.panel-intro { max-width: 780px; margin-bottom: 26px; }
-.panel-intro h3 { margin-top: 0; }
-.service-list { display: grid; grid-template-columns: 1fr 1fr; column-gap: 48px; }
-.service-list article { display: grid; grid-template-columns: 35px 1fr; gap: 12px; border-top: 1px solid #d4af372b; padding: 22px 0; }
-.service-number { color: var(--gold); font-size: 12px; padding-top: 5px; }
-.service-list h4 { font-family: "Cormorant Garamond", Georgia, serif; color: var(--light); font-size: 27px; line-height: 1.15; margin: 0 0 8px; }
-.service-list p { margin: 0; font-size: 15px; }
-.catering-page .steps h3 { font-size: 29px; }
-.catering-page #organizacao .photo img { object-position: center 30%; }
-.catering-page #faq .wrap { max-width: 1000px; }
+.catering-page .catering-hero {
+  min-height: 570px;
+}
+.catering-page .catering-hero h1 {
+  max-width: 850px;
+}
+.catering-page .strip {
+  margin-top: 32px;
+}
+.catering-page section {
+  padding: 72px 0;
+}
+.catering-page .intro {
+  margin-bottom: 30px;
+}
+.editorial-grid {
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  gap: clamp(30px, 6vw, 100px);
+  align-items: start;
+}
+.editorial-copy {
+  max-width: 720px;
+}
+.editorial-copy p:first-child {
+  margin-top: 0;
+}
+.editorial-copy p {
+  margin-bottom: 20px;
+}
+.service-tabs {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  border-bottom: 1px solid #d4af3740;
+}
+.service-tabs button {
+  background: transparent;
+  color: var(--muted);
+  border: 0;
+  border-bottom: 3px solid transparent;
+  padding: 18px 8px;
+  cursor: pointer;
+  font-weight: 600;
+}
+.service-tabs button[aria-selected="true"] {
+  color: var(--light);
+  border-bottom-color: var(--gold);
+  background: #d4af370b;
+}
+.service-panel {
+  padding: 32px 0 12px;
+}
+.service-panel[hidden] {
+  display: none;
+}
+.panel-intro {
+  max-width: 780px;
+  margin-bottom: 26px;
+}
+.panel-intro h3 {
+  margin-top: 0;
+}
+.service-list {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  column-gap: 48px;
+}
+.service-list article {
+  display: grid;
+  grid-template-columns: 35px 1fr;
+  gap: 12px;
+  border-top: 1px solid #d4af372b;
+  padding: 22px 0;
+}
+.service-number {
+  color: var(--gold);
+  font-size: 12px;
+  padding-top: 5px;
+}
+.service-list h4 {
+  font-family: "Cormorant Garamond", Georgia, serif;
+  color: var(--light);
+  font-size: 27px;
+  line-height: 1.15;
+  margin: 0 0 8px;
+}
+.service-list p {
+  margin: 0;
+  font-size: 15px;
+}
+.catering-page .steps h3 {
+  font-size: 29px;
+}
+.catering-page #organizacao .photo img {
+  object-position: center 30%;
+}
+.catering-page #faq .wrap {
+  max-width: 1000px;
+}
 @media (max-width: 700px) {
-  .catering-page section { padding: 48px 0; }
-  .editorial-grid, .service-list { grid-template-columns: 1fr; gap: 12px; }
-  .service-list { gap: 0; }
-  .service-tabs button { font-size: 12px; padding: 15px 3px; }
-  .catering-page .catering-hero { min-height: 0; }
-  .catering-page .steps { grid-template-columns: 1fr; }
+  .catering-page section {
+    padding: 48px 0;
+  }
+  .editorial-grid,
+  .service-list {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+  .service-list {
+    gap: 0;
+  }
+  .service-tabs button {
+    font-size: 12px;
+    padding: 15px 3px;
+  }
+  .catering-page .catering-hero {
+    min-height: 0;
+  }
+  .catering-page .steps {
+    grid-template-columns: 1fr;
+  }
 }
