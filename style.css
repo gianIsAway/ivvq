@@ -728,3 +728,84 @@ footer {
     grid-template-columns: 1fr;
   }
 }
+
+/* Enquadramento responsivo dos banners: preservar o topo do retrato. */
+.hero:before {
+  background-position:
+    center,
+    center,
+    right top;
+}
+.catering-hero:before {
+  background-position:
+    center,
+    right top;
+  background-size:
+    100% 100%,
+    auto max(100%, 570px);
+  background-repeat: no-repeat;
+}
+@media (max-width: 1000px) {
+  .hero,
+  .catering-page .catering-hero {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    min-height: 0;
+    background: #111214;
+  }
+  .hero:before,
+  .catering-hero:before {
+    position: relative;
+    inset: auto;
+    display: block;
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    max-height: 520px;
+    flex-shrink: 0;
+    background:
+      linear-gradient(0deg, #111214, transparent 22%),
+      url("assets/catering.webp") center top / contain no-repeat;
+  }
+  .hero .wrap {
+    padding: 24px 0 40px;
+  }
+}
+
+/* Catering: transição suave entre fotografia e fundo. */
+.catering-page .catering-hero {
+  background: #111214;
+}
+.catering-hero:before {
+  left: auto;
+  right: 0;
+  height: 100%;
+  width: auto;
+  aspect-ratio: 1 / 1;
+  max-width: 100%;
+  background: url("assets/catering.webp") right top / cover no-repeat;
+  -webkit-mask-image:
+    linear-gradient(to right, transparent, #000 34%),
+    linear-gradient(to top, transparent, #000 24%);
+  -webkit-mask-composite: source-in;
+  mask-image:
+    linear-gradient(to right, transparent, #000 34%),
+    linear-gradient(to top, transparent, #000 24%);
+  mask-composite: intersect;
+}
+@media (max-width: 1000px) {
+  .catering-hero:before {
+    height: auto;
+    width: min(100%, 520px);
+    align-self: center;
+    aspect-ratio: 1 / 1;
+    background-size: contain;
+    background-position: center top;
+    -webkit-mask-image:
+      linear-gradient(to top, transparent, #000 25%),
+      linear-gradient(to right, transparent, #000 8%, #000 92%, transparent);
+    mask-image:
+      linear-gradient(to top, transparent, #000 25%),
+      linear-gradient(to right, transparent, #000 8%, #000 92%, transparent);
+  }
+}
