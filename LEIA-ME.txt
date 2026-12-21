@@ -4,3 +4,5 @@ As fotografias não foram fornecidas. O site funciona com fundos e títulos prov
 O formulário abre WhatsApp com mensagem preenchida, não envia automaticamente nem guarda dados. O número foi interpretado como português (+351). Confirme o número, nome, textos e serviços antes de publicar. O link do restaurante está marcado como em breve. Não há servidor nem alojamento configurado.
 
 ATUALIZAÇÃO: ines.webp é a fotografia fornecida; hero.webp é uma composição provisória com essa fotografia; nexora.webp é um recorte da captura fornecida; catering.webp reutiliza a fotografia de eventos. As demais fotografias ainda não foram fornecidas e permanecem com fundos provisórios.
+
+Atualização IVV: logótipo no cabeçalho e rodapé, favicon nas duas páginas. Slogan oficial: Uma mulher, várias soluções.
