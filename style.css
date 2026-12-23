@@ -809,3 +809,78 @@ footer {
       linear-gradient(to right, transparent, #000 8%, #000 92%, transparent);
   }
 }
+
+/* IMA — Serviços domésticos */
+.strip {
+  grid-template-columns: repeat(4, 1fr);
+}
+.nav {
+  gap: 16px;
+}
+.nav nav {
+  gap: 16px;
+}
+.ima-hero {
+  background: radial-gradient(ellipse at 85% 40%, #30291e, var(--bg) 65%);
+}
+.ima-hero .editorial-grid {
+  align-items: center;
+}
+.ima-art {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+.ima-signature {
+  color: var(--gold);
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: 30px;
+  font-style: italic;
+}
+.ima-services {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 36px;
+}
+.ima-services article {
+  border-top: 1px solid #d4af3766;
+  padding-top: 22px;
+}
+.cleaning-page form label {
+  display: grid;
+  gap: 6px;
+}
+@media (max-width: 1200px) {
+  .menu {
+    display: block;
+  }
+  .nav nav {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background: var(--bg);
+    padding: 25px 7%;
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .nav nav.open {
+    display: flex;
+  }
+  .nav > .btn {
+    display: none;
+  }
+}
+@media (max-width: 1000px) {
+  .strip {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media (max-width: 700px) {
+  .strip,
+  .ima-services,
+  .ima-hero .editorial-grid {
+    grid-template-columns: 1fr;
+  }
+}
